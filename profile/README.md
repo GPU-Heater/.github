@@ -67,13 +67,13 @@ The following demonstrations are hosted separately from the application reposito
 ### Local Document RAG
 
 <p align="center">
-  <img src="docs/assets/demo-rag.gif" alt="Local Document RAG & Analysis Demo" width="100%">
+  <img src="assets/demo-rag.gif" alt="Local Document RAG & Analysis Demo" width="100%">
 </p>
 
 ### IDE Coding Assistant
 
 <p align="center">
-  <img src="docs/assets/demo-vscode.gif" alt="Native VSCode Extension Explain Code Demo" width="100%">
+  <img src="assets/demo-vscode.gif" alt="Native VSCode Extension Explain Code Demo" width="100%">
 </p>
 
 ---
